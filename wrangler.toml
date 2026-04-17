@@ -1,0 +1,12 @@
+name = "custom-ua"
+main = "src/index.ts"
+compatibility_date = "2025-01-01"
+
+# 可选：在这里配置允许代理的目标主机白名单（逗号分隔）
+# [vars]
+# ALLOWED_HOSTS = "api.openai.com,api.anthropic.com"
+
+# 部署后用以下命令设置自定义 UA：
+#   wrangler secret put CUSTOM_UA
+# 如需多目标分别设置，可以设置：
+#   wrangler secret put CUSTOM_UA_API_OPENAI_COM
